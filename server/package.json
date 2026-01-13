@@ -9,8 +9,8 @@
   "dependencies": {
     "bcryptjs": "2.4.3",
     "graphql-yoga": "1.16.4",
-    "jsonwebtoken": "8.3.0",
-    "nodemailer": "4.6.7",
+    "jsonwebtoken": "9.0.0",
+    "nodemailer": "7.0.7",
     "prisma-binding": "2.1.6"
   },
   "devDependencies": {
